@@ -30,3 +30,7 @@ git clone https://github.com/DavidMv3/solucion_renuncia_empleados.git
 cd solucion_renuncia_empleados
 pip install -r requirements.txt
 jupyter notebook solucion_renuncia_empleados.ipynb
+
+## Video demostrativo
+- **Enlace al video:** https://drive.google.com/drive/folders/1KxcT_-Ha-LmdfhK152Cv31iynOwfnsLL?usp=sharing
+
