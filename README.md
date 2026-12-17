@@ -26,7 +26,7 @@ Este proyecto implementa un flujo completo de clasificación supervisada para pr
 ## Cómo ejecutarlo
 ### Opción 1: Local (Jupyter Notebook / VS Code)
 ```bash
-git clone <URL_DE_TU_REPOSITORIO>
-cd <NOMBRE_DEL_REPOSITORIO>
+git clone https://github.com/DavidMv3/solucion_renuncia_empleados.git
+cd solucion_renuncia_empleados
 pip install -r requirements.txt
 jupyter notebook solucion_renuncia_empleados.ipynb
